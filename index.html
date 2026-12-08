@@ -464,7 +464,7 @@
       <div class="notes">
         <div class="note"><strong>Médication :</strong> je peux vous rappeler de prendre vos médicaments, mais je ne les prépare ni ne les administre.</div>
         <div class="note"><strong>Entente écrite :</strong> les modalités sont confirmées par écrit avant la première visite, et tout ce qui se passe chez vous reste confidentiel.</div>
-        <div class="note"><strong>Durée des visites :</strong> une heure au minimum, pour prendre le temps de bien faire les choses.</div>
+        <div class="note"><strong>Durée des visites :</strong> deux heures au minimum, pour prendre le temps de bien faire les choses.</div>
       </div>
 
       <div style="height:22px"></div>
@@ -484,7 +484,7 @@
           </div>
           <div>
             <label for="calc-hours">Durée d'une visite (heures)</label>
-            <input id="calc-hours" type="number" min="1" max="12" step="0.5" value="2" inputmode="decimal" />
+            <input id="calc-hours" type="number" min="2" max="12" step="0.5" value="2" inputmode="decimal" />
           </div>
           <div>
             <label for="calc-visits">Visites par semaine</label>
@@ -558,7 +558,7 @@
         <div class="step">
           <span class="step-num">4</span>
           <h3>Les visites commencent</h3>
-          <p>Les visites, d'une heure au minimum, s'installent à votre rythme. On ajuste selon vos besoins.</p>
+          <p>Les visites, de deux heures au minimum, s'installent à votre rythme. On ajuste selon vos besoins.</p>
         </div>
       </div>
     </div>
@@ -698,7 +698,7 @@
   function fmt(n){ return (Math.round(n*100)/100).toLocaleString('fr-CA',{maximumFractionDigits:2}) + ' $'; }
   function update(){
     var rate = parseFloat(service.value) || 0;
-    var h = Math.min(12, Math.max(1, parseFloat(hours.value) || 0));
+    var h = Math.min(12, Math.max(2, parseFloat(hours.value) || 0));
     var v = Math.min(7, Math.max(1, parseInt(visits.value,10) || 1));
     var perVisit = rate * h;
     var perWeek = perVisit * v;
